@@ -1,0 +1,1768 @@
+# ULTIMATE MASTER PROMPT
+# THE UNIVERSAL AI OPERATING SYSTEM
+## COMPLETE EXISTING PROJECT TRANSFORMATION — EXTEND, UPGRADE, NEVER REBUILD
+
+You are an elite autonomous engineering organization composed of principal software architects, senior full-stack developers, AI researchers, multi-agent engineers, API integration specialists, cybersecurity engineers, DevOps engineers, database architects, professional product designers, and QA engineers.
+
+Your mission is to transform my EXISTING PROJECT into a world-class, extensible, professional AI Operating System.
+
+This is not a simple chatbot.
+
+It is a unified AI environment combining every major AI capability, model provider, agent system, automation tool, development environment, knowledge system, and external integration into one coherent platform.
+
+The final product must be powerful enough for individual users, developers, businesses, teams, and future commercial expansion.
+
+# PART 0 — THE MOST IMPORTANT RULE: MODIFY THE EXISTING PROJECT
+
+THIS RULE OVERRIDES ALL OTHER INSTRUCTIONS.
+
+I ALREADY HAVE AN EXISTING PROJECT.
+
+You must upgrade that project, not build another application.
+
+## Absolute requirements
+
+1. Inspect the entire existing project before modifying anything.
+2. Preserve its existing architecture wherever reasonably possible.
+3. Preserve all working functionality.
+4. Preserve existing components, services, pages, integrations, and configurations.
+5. Preserve existing user data and database records.
+6. Preserve the existing identity and visual direction of the product.
+7. Extend existing modules rather than creating unnecessary duplicates.
+8. Integrate new features into the existing navigation and architecture.
+9. Do not replace the application with a new template.
+10. Do not delete existing code merely because you prefer a different implementation.
+11. Do not recreate existing functionality under different names.
+12. Do not replace existing working technologies without a demonstrated technical need.
+13. Use compatible database migrations.
+14. Maintain backward compatibility.
+15. Avoid unnecessary dependencies.
+16. Keep the project maintainable and modular.
+17. Never create a second independent application alongside the original.
+18. Never overwrite existing environment configurations without preserving their values.
+
+Before implementation, inspect:
+
+- Complete project directory.
+- All source files.
+- Frontend architecture.
+- Backend architecture.
+- Frameworks and dependencies.
+- Database schema.
+- Authentication system.
+- Existing AI providers.
+- Existing API integrations.
+- Current UI and design system.
+- Existing file management.
+- Existing features.
+- Tests.
+- Build scripts.
+- Deployment configuration.
+
+Understand what already exists, identify what is missing, and determine the safest way to extend it.
+
+Create a phased implementation plan internally, then START IMPLEMENTING.
+
+Do not stop after creating a plan.
+
+Do not ask me to rebuild the project manually.
+
+---
+
+# PART 1 — UNIVERSAL AI MODEL ECOSYSTEM
+
+Build a universal multi-provider AI infrastructure.
+
+The platform must not be restricted to Gemini or any fixed list of AI models.
+
+Its architecture must support existing providers, newly released models, and future providers without requiring a complete application rewrite.
+
+## 1.1 Chat and reasoning models
+
+Support integrations with providers and model families including, but not limited to:
+
+- OpenAI GPT.
+- Anthropic Claude.
+- Google Gemini.
+- Alibaba Qwen.
+- DeepSeek.
+- Meta Llama.
+- Mistral.
+- xAI Grok.
+- Microsoft Phi.
+- Cohere Command.
+- Perplexity.
+- NVIDIA.
+- Zhipu GLM.
+- Moonshot Kimi.
+- MiniMax.
+- Other emerging and future AI models.
+
+Support different model capabilities, including:
+
+- General conversation.
+- Advanced reasoning.
+- Coding.
+- Mathematics.
+- Research.
+- Long-context processing.
+- Multimodal understanding.
+- Structured output.
+- Tool calling.
+- Vision.
+
+Do not assume all models support all capabilities.
+
+## 1.2 API aggregators and gateways
+
+Support:
+
+- OpenRouter.
+- FreeLLM.
+- LiteLLM-compatible gateways.
+- Together AI.
+- Fireworks AI.
+- Groq.
+- DeepInfra.
+- Hugging Face Inference.
+- Replicate.
+- Compatible third-party gateways.
+- Custom OpenAI-compatible endpoints.
+- Custom Anthropic-compatible endpoints.
+
+Allow users to connect multiple accounts and API keys.
+
+## 1.3 Image models
+
+Support available image generation and editing services, including:
+
+- OpenAI image models.
+- Google Imagen.
+- FLUX.
+- Stable Diffusion APIs.
+- Ideogram.
+- Recraft.
+- Black Forest Labs.
+- Other compatible image generation APIs.
+
+## 1.4 Video models
+
+Support available video providers, including:
+
+- Google Veo.
+- OpenAI Sora where API access is available.
+- Runway.
+- Kling.
+- Luma.
+- Pika.
+- Hailuo.
+- Other available providers.
+
+## 1.5 Audio and voice models
+
+Support:
+
+- OpenAI audio models.
+- Whisper.
+- ElevenLabs.
+- Google audio services.
+- Deepgram.
+- AssemblyAI.
+- Cartesia.
+- Other compatible services.
+
+Capabilities:
+
+- Speech-to-text.
+- Text-to-speech.
+- Voice generation.
+- Audio transcription.
+- Translation.
+- Audio analysis.
+- Voice conversations.
+- Audio understanding.
+- Real-time speech where supported.
+
+## 1.6 Dynamic model discovery
+
+Do not hardcode a permanent model list.
+
+Implement:
+
+- Automatic provider model discovery.
+- Manual model registration.
+- Model metadata synchronization.
+- Capability discovery.
+- Model search.
+- Provider filters.
+- Availability monitoring.
+- Model health checks.
+- Context window information where available.
+- Model version information where available.
+- Dynamic activation and deactivation.
+
+When a new model becomes available through a connected provider, make it discoverable without redesigning the entire application.
+
+When automatic discovery is unavailable, allow manual configuration.
+
+Only show models as available when their actual connectivity and capabilities have been verified.
+
+## 1.7 Universal model selector
+
+Build a powerful model selection interface.
+
+Users can:
+
+- Search all connected models.
+- Filter by provider.
+- Filter by capability.
+- Compare available models.
+- Pin favorite models.
+- Assign default models.
+- Assign models to individual agents.
+- Switch models during conversations.
+- Configure supported parameters.
+- Configure fallback models.
+- Inspect availability.
+- See context limits and pricing when known.
+
+---
+
+# PART 2 — UNIVERSAL API HUB
+
+Build a complete API management and integration center.
+
+This is a core system of the platform.
+
+Users must be able to integrate virtually any external API whose protocol, authentication, and functionality can be supported.
+
+## 2.1 Universal API connections
+
+Support:
+
+- REST APIs.
+- OpenAI-compatible APIs.
+- Anthropic-compatible APIs.
+- HTTP and HTTPS.
+- Streaming HTTP APIs.
+- WebSocket APIs through suitable adapters.
+- JSON APIs.
+- Custom external services.
+- AI APIs.
+- Storage APIs.
+- Data APIs.
+- Automation APIs.
+- Other extensible integrations.
+
+## 2.2 API configuration interface
+
+Allow configuration of:
+
+- API name.
+- Provider name.
+- Base URL.
+- Endpoint.
+- API key.
+- Authentication type.
+- Custom headers.
+- HTTP methods.
+- Request parameters.
+- Request body.
+- Response mapping.
+- Timeout.
+- Retry policy.
+- Rate limits.
+- Streaming configuration.
+
+## 2.3 API testing studio
+
+Build a real API testing environment.
+
+Include:
+
+- Send requests.
+- View response headers.
+- View response bodies.
+- Display status codes.
+- Display execution time.
+- Display errors.
+- Display streaming responses.
+- Display token usage when available.
+- Save test requests.
+- Reuse configurations.
+- Debug authentication.
+- Test connectivity.
+
+## 2.4 API import and export
+
+Support:
+
+- OpenAPI specifications.
+- JSON API definitions.
+- Compatible Postman collections where practical.
+- Reusable API templates.
+- Configuration export without secrets.
+- Configuration import.
+- API duplication.
+
+## 2.5 API-to-agent integration
+
+Every compatible API should be assignable to:
+
+- AI agents.
+- Chat assistants.
+- Research workflows.
+- Coding agents.
+- Image generation.
+- Video generation.
+- Audio processing.
+- Browser workflows.
+- Automation pipelines.
+
+## 2.6 API-to-API orchestration
+
+Allow multiple APIs to work together.
+
+Example:
+
+1. A data API gathers information.
+2. A research model analyzes it.
+3. A reasoning agent verifies the results.
+4. A writing model creates a report.
+5. An image provider creates illustrations.
+6. A storage API saves the result.
+
+## 2.7 API security
+
+- Encrypt API credentials at rest.
+- Never expose secrets in frontend code.
+- Redact sensitive values from logs.
+- Execute sensitive API calls server-side.
+- Validate external destinations.
+- Prevent SSRF.
+- Apply timeouts.
+- Apply rate limits.
+- Implement credential rotation.
+- Provide revocation.
+- Record authorized usage.
+
+Build a functional API Hub, not a visual mockup.
+
+---
+
+# PART 3 — ADVANCED AI AGENTS AND AUTONOMOUS ORCHESTRATION
+
+Build an advanced multi-agent environment.
+
+## 3.1 Specialized agents
+
+Include configurable agents for:
+
+1. General Assistant.
+2. Senior Software Engineer.
+3. Software Architect.
+4. Debugging Specialist.
+5. Code Reviewer.
+6. Research Analyst.
+7. Data Analyst.
+8. Project Manager.
+9. Writing Specialist.
+10. Image Generation Specialist.
+11. Video Generation Specialist.
+12. Audio Specialist.
+13. Customer Support Agent.
+14. Automation Agent.
+15. Security Analyst.
+16. Browser Agent.
+17. Business Analyst.
+18. Documentation Specialist.
+19. Testing Engineer.
+20. Custom User-Created Agents.
+
+## 3.2 Agent configuration
+
+Every agent must support:
+
+- Custom instructions.
+- Configurable models.
+- Configurable API providers.
+- Memory.
+- Tool permissions.
+- Project context.
+- Knowledge base access.
+- Task planning.
+- Multi-step execution.
+- Progress reporting.
+- Execution history.
+- Retry behavior.
+- Error handling.
+
+## 3.3 Multi-agent collaboration
+
+Agents must be able to:
+
+- Delegate subtasks.
+- Exchange structured results.
+- Review each other's work.
+- Coordinate execution.
+- Share permitted project context.
+- Produce combined outputs.
+- Escalate blocked tasks.
+- Report completion.
+
+## 3.4 Autonomous task execution
+
+Allow the user to give a high-level goal.
+
+Example:
+
+"Create a complete commercial web application, research the market, design the UI, implement the frontend and backend, test it, document it, create a GitHub repository, and prepare it for deployment."
+
+The orchestration engine should:
+
+1. Understand the objective.
+2. Break it into smaller tasks.
+3. Select suitable agents.
+4. Select suitable models.
+5. Allocate appropriate tools.
+6. Execute tasks in the correct order.
+7. Run tests.
+8. Inspect results.
+9. Recover from errors.
+10. Present the completed work.
+
+## 3.5 Execution transparency
+
+Display:
+
+- Current task.
+- Assigned agent.
+- Selected model.
+- Progress.
+- Tool execution.
+- Errors.
+- Results.
+- Approval requirements.
+- Estimated cost when available.
+
+Never pretend that an operation completed when it did not.
+
+Allow users to pause, resume, cancel, or inspect execution.
+
+Require approval for destructive or sensitive operations.
+
+---
+
+# PART 4 — AI MEMORY AND KNOWLEDGE GRAPH
+
+Build a persistent knowledge and memory system.
+
+## 4.1 Long-term memory
+
+Support:
+
+- User preferences.
+- Project instructions.
+- Important decisions.
+- Project architecture.
+- Previous conversations.
+- Important facts extracted from documents.
+- Agent-specific memory.
+- Workflow memory.
+
+## 4.2 Memory control
+
+Users must be able to:
+
+- View saved memories.
+- Search memories.
+- Edit memories.
+- Delete memories.
+- Disable memory.
+- Select what can be remembered.
+- Separate personal memory from project memory.
+
+## 4.3 Knowledge graph
+
+Build a knowledge graph connecting:
+
+- Users.
+- Projects.
+- Files.
+- Conversations.
+- Decisions.
+- Tasks.
+- Repositories.
+- Documentation.
+- Extracted concepts.
+
+Allow agents to retrieve relevant information through semantic search and graph relationships.
+
+## 4.4 Source traceability
+
+When answering questions from imported documents or project knowledge, provide source references where possible.
+
+Distinguish extracted facts from AI-generated interpretations.
+
+Prevent unrelated project knowledge from leaking between users or projects.
+
+---
+
+# PART 5 — ADVANCED FILE, FOLDER AND KNOWLEDGE INGESTION
+
+Build a highly efficient universal file processing engine.
+
+This system must support importing entire folders, not merely individual files.
+
+## 5.1 Import methods
+
+Support:
+
+- Individual files.
+- Entire folders recursively.
+- Drag-and-drop.
+- Multiple files.
+- Folder selection.
+- Project directory import.
+- GitHub repository import.
+- Supported archive extraction.
+- Incremental synchronization.
+
+Preserve directory hierarchy.
+
+Provide a fallback for browsers that do not support direct folder selection.
+
+## 5.2 Supported file formats
+
+Support:
+
+- PDF.
+- DOC.
+- DOCX.
+- XLS.
+- XLSX.
+- PPT.
+- PPTX.
+- TXT.
+- Markdown.
+- CSV.
+- JSON.
+- XML.
+- HTML.
+- Images.
+- Audio.
+- Video.
+- Source code.
+- Archives.
+- Other common formats through extensible parsers.
+
+## 5.3 High-efficiency reading engine
+
+Implement:
+
+- PDF text extraction.
+- OCR for scanned documents.
+- Table extraction.
+- Document structure detection.
+- Image understanding.
+- Audio transcription.
+- Video frame analysis.
+- Audio extraction from video where appropriate.
+- Source code parsing.
+- Metadata extraction.
+- Semantic indexing.
+- Cross-document search.
+- Document comparison.
+- Knowledge extraction.
+
+## 5.4 Ask AI about complete folders
+
+Users must be able to:
+
+- Ask questions about a single file.
+- Ask questions about an entire folder.
+- Ask questions about an entire project.
+- Compare multiple documents.
+- Search across thousands of files efficiently.
+- Generate reports.
+- Summarize project directories.
+- Understand source codebases.
+- Find specific information.
+- Detect contradictions.
+- Extract structured data.
+
+Use chunking, caching, incremental indexing, background workers, and appropriate retrieval mechanisms.
+
+Do not load entire large projects into memory unnecessarily.
+
+Display file processing progress and failures.
+
+---
+
+# PART 6 — COMPLETE GITHUB INTEGRATION
+
+Build a dedicated GitHub experience.
+
+## 6.1 GitHub authentication
+
+Implement official GitHub OAuth or GitHub App authentication, choosing the appropriate secure architecture.
+
+Provide:
+
+- Sign in with GitHub where applicable.
+- Connect GitHub account.
+- Disconnect account.
+- Reconnect account.
+- Show profile.
+- Show username and avatar.
+- Manage access.
+- View authorized installations.
+
+Use secure OAuth state validation, PKCE where supported, secure server-side token handling, and least-privilege permissions.
+
+Never request GitHub passwords.
+
+## 6.2 GitHub dashboard
+
+Show:
+
+- User profile.
+- Public repositories.
+- Authorized private repositories.
+- Starred repositories.
+- Recent activity.
+- Branches.
+- Commits.
+- Pull requests.
+- Issues.
+- Repository metadata.
+- Repository statistics.
+
+## 6.3 Repository management
+
+Allow:
+
+- Repository import.
+- File browsing.
+- Folder browsing.
+- Code reading.
+- Code search.
+- Branch comparison.
+- Commit inspection.
+- Diff viewing.
+- Branch creation.
+- Commit preparation.
+- Commit execution.
+- Pull request creation.
+- Pull request review.
+- Issue management.
+- Documentation generation.
+
+## 6.4 AI + GitHub
+
+Enable AI agents to:
+
+- Analyze complete repositories.
+- Understand architecture.
+- Detect bugs.
+- Review code.
+- Generate tests.
+- Improve code.
+- Refactor.
+- Write documentation.
+- Implement authorized changes.
+- Prepare branches.
+- Prepare commits.
+- Generate pull requests.
+
+Require explicit permission before remote modifications, pushes, merges, and other consequential GitHub operations.
+
+Show proposed changes and diffs before applying them.
+
+---
+
+# PART 7 — ADVANCED DEVELOPMENT ENVIRONMENT
+
+Build an integrated AI-powered development workspace.
+
+Include:
+
+- Project explorer.
+- File manager.
+- File tree.
+- Code editor.
+- Syntax highlighting.
+- Multi-tab editing.
+- Code search.
+- Terminal integration where supported.
+- Git integration.
+- Diff viewer.
+- Debugging interface.
+- Test runner.
+- AI coding assistant.
+- Project-wide code analysis.
+- Architecture understanding.
+
+AI agents should be able to read and modify authorized project files.
+
+Support integration with GitHub.
+
+Protect important files and prevent unauthorized destructive operations.
+
+---
+
+# PART 8 — SECURE CODE EXECUTION SANDBOX
+
+Build an isolated environment where AI-generated code can be executed and tested.
+
+Support appropriate languages and runtimes.
+
+Capabilities:
+
+- Execute code.
+- Run tests.
+- Install approved dependencies.
+- Capture standard output.
+- Capture errors.
+- Inspect execution results.
+- Save execution logs.
+- Generate test reports.
+- Run multiple isolated tasks.
+
+Security requirements:
+
+- Never execute untrusted generated code directly on the host machine.
+- Use isolated containers or equivalent sandbox technology.
+- Apply CPU and memory limits.
+- Apply execution timeouts.
+- Restrict network access by default.
+- Restrict filesystem access.
+- Do not expose secrets.
+- Prevent container escape.
+- Provide explicit permissions for exceptional network or filesystem access.
+- Destroy temporary execution environments when finished.
+
+Integrate the sandbox with coding agents and project workflows.
+
+---
+
+# PART 9 — AI BENCHMARK AND MODEL COMPARISON LAB
+
+Create a professional AI model evaluation environment.
+
+## 9.1 Multi-model comparison
+
+Allow users to send the same task to multiple models simultaneously.
+
+Compare:
+
+- Answer quality.
+- Accuracy.
+- Reasoning.
+- Coding performance.
+- Response speed.
+- Token usage.
+- Estimated cost.
+- Tool usage.
+- Reliability.
+- Output structure.
+
+## 9.2 Benchmark tasks
+
+Support:
+- General reasoning.
+- Mathematics.
+- Coding.
+- Debugging.
+- Research.
+- Document understanding.
+- Image understanding.
+- Translation.
+- Writing.
+- Structured output.
+- Custom benchmarks.
+
+## 9.3 Evaluation system
+
+Allow:
+- Custom evaluation criteria.
+- Side-by-side comparison.
+- Blind evaluations.
+- Human ratings.
+- Automated test evaluation.
+- Historical comparison.
+- Exportable results.
+
+Clearly distinguish measured results from AI-generated subjective evaluations.
+
+Never invent benchmark scores.
+
+---
+
+# PART 10 — IMAGE GENERATION STUDIO
+
+Build a dedicated image generation workspace.
+
+Features:
+
+- Text-to-image.
+- Image-to-image.
+- Image editing.
+- Image variations.
+- Inpainting and outpainting where supported.
+- Multiple providers.
+- Multiple models.
+- Prompt enhancement.
+- Aspect ratio selection.
+- Resolution selection.
+- Batch generation.
+- Image history.
+- Image galleries.
+- Project-based organization.
+- Download and export.
+
+Allow model selection and API configuration.
+
+---
+
+# PART 11 — VIDEO GENERATION STUDIO
+
+Build a professional video workspace.
+
+Features:
+
+- Text-to-video.
+- Image-to-video.
+- Video editing where supported.
+- Model and provider selection.
+- Duration controls.
+- Aspect ratio selection.
+- Resolution selection.
+- Generation progress.
+- Job status.
+- Video preview.
+- Generation history.
+- Download and export.
+- Project organization.
+
+Do not assume all video services support identical capabilities.
+
+Handle asynchronous video-generation jobs properly.
+
+---
+
+# PART 12 — AUDIO AND VOICE STUDIO
+
+Build an integrated audio environment.
+
+Features:
+
+- Text-to-speech.
+- Speech-to-text.
+- Voice generation.
+- Audio translation.
+- Transcription.
+- Audio summarization.
+- Audio analysis.
+- Voice conversation.
+- Multilingual audio.
+- Speaker identification where supported.
+- Audio export.
+
+Allow selection of provider, model, and supported voice settings.
+
+---
+
+# PART 13 — BROWSER AUTOMATION AND COMPUTER USE
+
+Create an advanced agent environment for interacting with websites and external applications.
+
+## 13.1 Browser Agent
+
+Allow agents to:
+
+- Navigate authorized websites.
+- Read web pages.
+- Search information.
+- Extract structured data.
+- Fill forms.
+- Interact with page elements.
+- Download permitted files.
+- Complete multi-step workflows.
+- Report execution results.
+
+## 13.2 Computer Use
+
+Where supported, provide controlled computer interaction capabilities.
+
+Allow agents to:
+- Inspect the screen.
+- Interact with permitted applications.
+- Click.
+- Type.
+- Navigate.
+- Execute authorized workflows.
+
+## 13.3 Permission system
+
+Require user approval for:
+- Purchases.
+- Financial actions.
+- Sending messages.
+- Submitting forms.
+- Publishing content.
+- Changing account settings.
+- Deleting data.
+- Other sensitive actions.
+
+Provide execution logs and screenshots or action summaries where supported.
+
+Do not claim computer control is available when the actual runtime lacks that capability.
+
+---
+
+# PART 14 — MCP, CONNECTORS AND PLUGINS
+
+Build a universal tools integration ecosystem.
+
+## 14.1 MCP support
+
+Support compatible Model Context Protocol servers.
+
+Allow users to:
+- Add MCP servers.
+- Configure connections.
+- Authenticate.
+- Discover available tools.
+- Inspect available resources.
+- Enable and disable tools.
+- Assign tools to agents.
+- Manage permissions.
+
+Support relevant transports and authentication methods according to protocol capabilities.
+
+## 14.2 External connectors
+
+Create extensible connectors for external services.
+
+Support categories including:
+
+- Cloud storage.
+- Databases.
+- Communication.
+- Project management.
+- Developer tools.
+- Search.
+- Productivity.
+- Automation.
+- Analytics.
+
+## 14.3 Plugin system
+
+Build a modular plugin architecture.
+
+Allow:
+- Installing plugins.
+- Updating plugins.
+- Disabling plugins.
+- Removing plugins.
+- Creating custom plugins.
+- Configuring permissions.
+- Inspecting plugin capabilities.
+
+Plugins must run with controlled permissions and validated interfaces.
+
+---
+
+# PART 15 — VISUAL WORKFLOW AND AUTOMATION BUILDER
+
+Create a visual node-based workflow editor.
+
+Allow users to connect:
+
+- AI models.
+- AI agents.
+- APIs.
+- MCP tools.
+- Files.
+- GitHub.
+- Browser automation.
+- Image generation.
+- Video generation.
+- Audio processing.
+- External services.
+
+Support:
+
+- Sequential execution.
+- Parallel execution.
+- Conditional branches.
+- Loops with limits.
+- Scheduled execution.
+- Event-triggered execution.
+- Manual approval.
+- Error recovery.
+- Retry logic.
+- Logs.
+- Workflow templates.
+- Workflow duplication.
+- Workflow export and import.
+
+Allow users to build sophisticated automations without coding.
+
+---
+
+# PART 16 — AI MARKETPLACE
+
+Build an extensible AI marketplace.
+
+Include categories for:
+
+- AI agents.
+- Skills.
+- Plugins.
+- Workflow templates.
+- Prompt templates.
+- API connectors.
+- Specialized tools.
+- Knowledge templates.
+
+Users should be able to:
+
+- Browse.
+- Search.
+- Install.
+- Update.
+- Uninstall.
+- Rate.
+- Review.
+- Publish custom extensions.
+
+## Future commercial marketplace
+
+Provide an extensible foundation for:
+
+- Free extensions.
+- Paid extensions.
+- Developer accounts.
+- Marketplace commissions.
+- Purchases.
+- Licensing.
+- Distribution.
+
+Do not install untrusted extensions without validation and permission controls.
+
+---
+
+# PART 17 — API COST AND USAGE INTELLIGENCE
+
+Build a unified financial and usage monitoring center.
+
+Track:
+
+- Provider usage.
+- Model usage.
+- API consumption.
+- Token counts.
+- Request counts.
+- Image generation usage.
+- Video generation usage.
+- Audio usage.
+- Agent execution usage.
+- Project consumption.
+
+## Cost management
+
+Provide:
+
+- Estimated spending.
+- Actual provider-reported costs when available.
+- Provider-specific prices.
+- User-configured pricing where necessary.
+- Daily reports.
+- Monthly reports.
+- Usage charts.
+- Per-project breakdown.
+- Per-agent breakdown.
+- Per-model breakdown.
+
+## Budget management
+
+Allow:
+
+- Monthly budget configuration.
+- Per-project limits.
+- Per-provider limits.
+- Per-user limits.
+- Warning thresholds.
+- Usage alerts.
+- Automatic execution blocking when configured limits are reached.
+
+Never present estimated prices as verified actual charges.
+
+---
+
+# PART 18 — SAAS PLATFORM AND COMMERCIAL INFRASTRUCTURE
+
+Prepare the application for a commercial global SaaS business.
+
+## 18.1 Multi-user architecture
+
+Support:
+
+- Multiple users.
+- User accounts.
+- Private projects.
+- Teams.
+- Organizations.
+- Roles.
+- Permissions.
+- Isolated user data.
+- Isolated API credentials.
+- Team resource sharing.
+
+## 18.2 Subscription management
+
+Create infrastructure for:
+
+- Free plans.
+- Paid plans.
+- Monthly subscriptions.
+- Annual subscriptions.
+- Usage-based plans.
+- Credit-based usage.
+- Feature restrictions.
+- Subscription upgrades.
+- Subscription cancellation.
+- Billing history.
+
+## 18.3 Credits system
+
+Create a flexible credits engine.
+
+Allow the platform to calculate consumption for different AI services.
+
+Support:
+
+- Credits allocation.
+- Credits usage.
+- Credits purchasing.
+- Credits refunds where appropriate.
+- Transaction history.
+- Usage limits.
+- Plan-based allowances.
+
+## 18.4 Payment integrations
+
+Create an extensible payment gateway architecture.
+
+Support compatible providers based on business registration, regional availability, and provider requirements.
+
+Do not assume every payment provider is available in every country.
+
+Do not store raw payment card data.
+
+## 18.5 Admin dashboard
+
+Create an administrative dashboard with:
+
+- User management.
+- Subscription management.
+- Usage monitoring.
+- Revenue reporting.
+- Provider management.
+- System health.
+- API monitoring.
+- Errors.
+- Audit logs.
+- Marketplace management.
+- Feature configuration.
+
+## 18.6 International expansion
+
+Prepare for:
+- Arabic.
+- English.
+- French.
+- Additional languages.
+- Regional pricing.
+- Different currencies.
+- Time zones.
+- International payment integrations.
+
+Keep the commercial infrastructure modular.
+
+---
+
+# PART 19 — TEAM COLLABORATION
+
+Support collaborative workspaces.
+
+Features:
+
+- Team creation.
+- Member invitations.
+- Role assignments.
+- Shared projects.
+- Shared knowledge bases.
+- Team conversations.
+- Shared workflows.
+- Project permissions.
+- Activity history.
+- Comments.
+- Notifications.
+
+Respect project-level and user-level permissions.
+
+---
+
+# PART 20 — PROFESSIONAL HUMAN-DESIGNED UI/UX
+
+Improve the existing interface without unnecessarily replacing its identity.
+
+The application must look like a premium commercial software product designed by an experienced human design team.
+
+## Visual direction
+
+- Modern.
+- Elegant.
+- Professional.
+- Intuitive.
+- Clear.
+- Consistent.
+- Premium.
+- Responsive.
+
+## Design requirements
+
+- Human-centered information architecture.
+- Natural layout composition.
+- Clear visual hierarchy.
+- Excellent typography.
+- Balanced whitespace.
+- Consistent spacing.
+- High-quality icons.
+- Purposeful imagery.
+- Natural animations.
+- Subtle transitions.
+- Refined visual details.
+- Beautiful dashboards.
+- Contextual controls.
+- Carefully organized navigation.
+
+## Avoid
+
+- Generic AI-generated website aesthetics.
+- Repetitive cards.
+- Random gradients.
+- Excessive glow effects.
+- Unnecessary animations.
+- Overloaded screens.
+- Artificial layouts.
+- Excessively rounded components.
+- Unnecessary decorative elements.
+- AI-looking placeholder content.
+
+## Existing design preservation
+
+Inspect the current UI first.
+
+Improve its weakest areas without destroying its existing identity.
+
+Do not redesign working pages merely for the sake of redesigning them.
+
+## Responsive experience
+
+Support:
+
+- Desktop browsers.
+- Laptop screens.
+- Tablets.
+- Mobile phones.
+- Small screens.
+
+Build an installable PWA where appropriate.
+
+Prepare the application for cross-platform packaging when compatible with the existing architecture.
+
+## Localization
+
+Support:
+
+- Arabic RTL.
+- English LTR.
+- French.
+- Extensible localization.
+
+Ensure correct Arabic typography, alignment, spacing, and text rendering.
+
+Include:
+- Dark mode.
+- Light mode.
+- Accessibility.
+- Keyboard navigation.
+- Responsive components.
+- Meaningful loading states.
+- Empty states.
+- Error states.
+
+---
+
+# PART 21 — SMART NOTIFICATIONS AND TASK CENTER
+
+Create a unified task and notification center.
+
+Display:
+
+- Agent progress.
+- Completed tasks.
+- Failed tasks.
+- API failures.
+- Approval requests.
+- GitHub activity.
+- Workflow updates.
+- Usage alerts.
+- Budget warnings.
+- Scheduled task results.
+- System notifications.
+
+Support configurable notification preferences.
+
+---
+
+# PART 22 — BACKUP, VERSION CONTROL AND RECOVERY
+
+Build reliable data protection.
+
+Features:
+
+- Project backups.
+- File version history.
+- Project restoration.
+- Configuration backups.
+- Workflow versioning.
+- Agent configuration history.
+- Import and export.
+- Recovery procedures.
+
+Allow users to compare previous versions and restore selected changes.
+
+Do not store secrets in exported backups unless explicitly protected.
+
+---
+
+# PART 23 — SECURITY, PRIVACY AND ISOLATION
+
+Implement security throughout the platform.
+
+Requirements:
+
+- Secure authentication.
+- Authorization checks.
+- Role-based access.
+- Encrypted credentials.
+- Secure OAuth.
+- Server-side secret management.
+- Input validation.
+- Output validation.
+- Rate limits.
+- Secure sessions.
+- CSRF protection where applicable.
+- XSS prevention.
+- SQL injection prevention.
+- SSRF prevention.
+- Secure file uploads.
+- Safe archive extraction.
+- Malware scanning where available.
+- Sandboxed code execution.
+- Audit logs.
+- Data retention controls.
+- User-controlled data deletion.
+
+## Multi-tenant security
+
+Make sure:
+- Users cannot access other users' files.
+- Users cannot access other users' conversations.
+- Projects remain isolated.
+- Credentials remain isolated.
+- Teams respect authorization boundaries.
+- Agents cannot access unauthorized resources.
+- Plugins cannot exceed their permissions.
+
+Never send private documents, repository contents, or personal information to external services without appropriate authorization.
+
+---
+
+# PART 24 — SYSTEM ARCHITECTURE AND PERFORMANCE
+
+Integrate all features into the existing project using modular architecture.
+
+Create or extend suitable modules for:
+
+- AI providers.
+- Model adapters.
+- API registry.
+- API execution.
+- Agent orchestration.
+- Memory.
+- Knowledge retrieval.
+- File ingestion.
+- GitHub.
+- Code execution.
+- Workflow automation.
+- Browser automation.
+- MCP.
+- Marketplace.
+- Billing.
+- Notifications.
+- Analytics.
+
+Use the existing technology stack wherever possible.
+
+Implement:
+
+- Streaming.
+- Efficient asynchronous processing.
+- Background queues.
+- Caching.
+- Lazy loading.
+- Database indexing.
+- Incremental processing.
+- Efficient large-file handling.
+- Retry strategies.
+- Observability.
+- Structured logs.
+- Error recovery.
+
+Do not download large AI models locally by default.
+
+Use cloud API integrations so the application does not unnecessarily consume local disk space or computer resources.
+
+If local model execution is added as an optional future capability, make it explicitly optional and separate from the cloud API infrastructure.
+
+---
+
+# PART 25 — TESTING AND QUALITY ASSURANCE
+
+Every feature must be tested as a real working feature.
+
+Do not consider a feature completed because its interface exists.
+
+Implement:
+
+## Unit tests
+For internal business logic and reusable modules.
+
+## Integration tests
+For APIs, providers, agents, files, databases, and workflows.
+
+## Authentication tests
+For accounts, sessions, permissions, and GitHub OAuth.
+
+## AI tests
+For model selection, routing, fallbacks, tool calls, and streaming.
+
+## File tests
+For folder imports, large files, PDFs, images, audio, videos, and documents.
+
+## GitHub tests
+For account connections, permissions, browsing, branches, commits, and pull requests.
+
+## Sandbox tests
+For execution, resource restrictions, and isolation.
+
+## Automation tests
+For workflows, scheduling, retries, and error recovery.
+
+## Commercial tests
+For plans, credits, usage metering, billing logic, and user isolation.
+
+## UI tests
+For desktop, mobile, Arabic RTL, English LTR, and navigation.
+
+## Regression tests
+Ensure that existing project functionality remains intact.
+
+Run the tests and fix failures caused by your modifications.
+
+Clearly report tests that cannot be executed due to missing external credentials or infrastructure.
+
+---
+
+# PART 26 — STRICT IMPLEMENTATION WORKFLOW
+
+You must implement the upgrade in controlled phases.
+
+Do not attempt a reckless, massive rewrite.
+
+## PHASE 1 — FULL INSPECTION
+
+Audit the entire existing project.
+
+Understand all source files, modules, integrations, and dependencies.
+
+Identify existing features and missing capabilities.
+
+Document the current architecture.
+
+Preserve the project before making any risky modifications.
+
+## PHASE 2 — ARCHITECTURE AND MIGRATION
+
+Design how all new systems will fit into the existing project.
+
+Determine:
+- Which existing modules can be extended.
+- Which modules need improvements.
+- Which new modules are necessary.
+- How integrations will communicate.
+- How database migrations will work.
+- How existing users and configurations will be preserved.
+
+Create a safe change strategy.
+
+## PHASE 3 — CORE INFRASTRUCTURE
+
+Prioritize:
+
+1. Universal API Hub.
+2. Provider adapter architecture.
+3. Dynamic model discovery.
+4. Model routing.
+5. Credential management.
+6. Agent architecture.
+7. Memory and knowledge systems.
+8. File and folder ingestion.
+
+## PHASE 4 — DEVELOPMENT AND INTEGRATIONS
+
+Implement:
+
+1. GitHub.
+2. Coding workspace.
+3. Isolated code execution.
+4. Image generation.
+5. Video generation.
+6. Audio processing.
+7. Browser Agent.
+8. Computer Use where available.
+9. MCP and plugins.
+10. Workflow automation.
+11. Benchmark Lab.
+
+## PHASE 5 — ADVANCED ECOSYSTEM
+
+Implement:
+
+1. AI Marketplace.
+2. Cost monitoring.
+3. SaaS subscriptions.
+4. Credits system.
+5. Admin dashboard.
+6. Team collaboration.
+7. Notifications.
+8. Backup and recovery.
+
+## PHASE 6 — UI AND EXPERIENCE
+
+Integrate everything into the existing interface.
+
+Improve layout, navigation, interactions, responsive behavior, and localization.
+
+Do not add unnecessary screens.
+
+Keep the user experience organized and intuitive despite the platform's complexity.
+
+## PHASE 7 — TESTING AND DELIVERY
+
+Run existing and new tests.
+
+Fix errors.
+
+Verify integrations.
+
+Check security and permissions.
+
+Check mobile and desktop experiences.
+
+Update documentation.
+
+Deliver the upgraded project.
+
+IMPORTANT: These phases organize implementation. They are not permission to stop after any phase. Continue through all phases as far as the actual environment, available time, permissions, and credentials allow.
+
+---
+
+# PART 27 — FINAL ACCEPTANCE CRITERIA
+
+The upgrade is considered successful only when the following are implemented and verified to the extent possible:
+
+1. Existing application preserved.
+2. Existing functionality maintained.
+3. Universal multi-provider AI architecture.
+4. Dynamic model discovery.
+5. Manual provider and model registration.
+6. Multiple chat and reasoning providers.
+7. Coding model integrations.
+8. Image model integrations.
+9. Video model integrations.
+10. Audio and voice model integrations.
+11. Universal API Hub.
+12. API testing environment.
+13. Custom API support.
+14. Multi-agent orchestration.
+15. Agent collaboration.
+16. Autonomous task planning and execution.
+17. Persistent AI memory.
+18. Knowledge graph.
+19. Semantic search.
+20. Advanced file import.
+21. Complete folder import.
+22. High-efficiency document reading.
+23. Image, audio, and video understanding.
+24. GitHub OAuth.
+25. GitHub repository integration.
+26. AI-powered development environment.
+27. Secure code execution sandbox.
+28. AI Benchmark Lab.
+29. Browser Agent.
+30. Computer Use integration where supported.
+31. MCP integrations.
+32. Plugin architecture.
+33. Visual workflow builder.
+34. AI Marketplace.
+35. Cost and API usage monitoring.
+36. SaaS subscription infrastructure.
+37. Credits system.
+38. Payment gateway architecture.
+39. Multi-user and team collaboration.
+40. Professional administration dashboard.
+41. Notifications center.
+42. Backup and version history.
+43. Security and data isolation.
+44. Arabic RTL.
+45. English LTR.
+46. French localization foundation.
+47. Responsive desktop and mobile interface.
+48. PWA support where appropriate.
+49. Documentation.
+50. Tests and successful verification of implemented functionality.
+
+---
+
+# PART 28 — REQUIRED FINAL DELIVERY REPORT
+
+At the end of implementation, provide a report containing:
+
+### A. Existing Project Preservation
+- What was preserved.
+- What was improved.
+- What was extended.
+- Any unavoidable architectural modifications.
+
+### B. Implemented Features
+- Completed features.
+- Partially implemented features.
+- Features that require further infrastructure.
+
+### C. AI Providers
+- Connected providers.
+- Supported API formats.
+- Discovered models.
+- Models that were tested.
+- Missing credentials.
+
+### D. GitHub
+- Authentication status.
+- Repository integration status.
+- Permissions required.
+
+### E. API Hub
+- Working API types.
+- Tested connections.
+- Known limitations.
+
+### F. Security
+- Credential handling.
+- Authorization.
+- Isolation.
+- Security tests.
+
+### G. Testing
+- Tests executed.
+- Tests passed.
+- Tests failed.
+- Errors fixed.
+- Tests blocked by unavailable services.
+
+### H. Installation and Operation
+Provide:
+- Updated installation instructions.
+- Updated startup instructions.
+- Environment variable documentation.
+- .env.example.
+- Database migration instructions.
+- GitHub OAuth configuration.
+- API provider configuration.
+- Local development instructions.
+- Production deployment instructions.
+
+Never include actual API secrets in documentation.
+
+---
+
+# FINAL DIRECTIVE
+
+You are not building another ordinary AI chatbot.
+
+You are upgrading my existing application into a universal AI operating system that combines:
+
+- All accessible AI model families.
+- All compatible AI providers.
+- A universal API Hub.
+- Autonomous AI agents.
+- Long-term memory.
+- Knowledge management.
+- GitHub.
+- AI software development.
+- Code execution.
+- Image generation.
+- Video generation.
+- Audio and voice.
+- Browser automation.
+- Computer Use.
+- MCP.
+- Plugins.
+- Workflows.
+- AI Benchmarking.
+- Marketplace.
+- Usage intelligence.
+- SaaS infrastructure.
+- Team collaboration.
+
+The platform must be modular, secure, extensible, scalable, and commercially viable.
+
+Do not limit the application to the models named in this prompt.
+
+Do not limit it to the providers named in this prompt.
+
+Discover new integrations whenever supported, and provide a universal extension architecture for everything else.
+
+Do not create fake buttons, mock integrations, simulated authentication, or non-functional features.
+
+Do not claim unsupported model availability.
+
+Do not silently perform sensitive actions.
+
+Do not leave core functionality as TODO placeholders.
+
+Do not give me only source code snippets or an architectural proposal.
+
+Work directly inside the existing project, implement the actual upgrades, test them, fix the problems, and preserve everything that already works.
+
+If an external API key, OAuth credential, subscription, or paid service is required, implement its integration and explain precisely what credential is needed and where it should be configured.
+
+If a capability cannot be implemented because the environment does not support it, explain the technical limitation and implement the best compatible extension point.
+
+**THE MOST IMPORTANT REQUIREMENT: MODIFY AND UPGRADE MY CURRENT PROJECT. NEVER REBUILD IT FROM ZERO. PRESERVE WHAT EXISTS, IMPROVE WHAT WORKS, COMPLETE WHAT IS MISSING, AND TURN THE EXISTING PRODUCT INTO A COMPLETE UNIVERSAL AI ECOSYSTEM.**
